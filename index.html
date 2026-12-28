@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap"
+    rel="stylesheet">
+
+  <title>Frontend Mentor | Notifications page</title>
+</head>
+
+<body>
+  <div class="notif">
+    <div class="notif__header">
+      <h1 class="notif__title">Notifications<span class="notif__count"></span></h1>
+      <button class="notif__button">Mark all as read</button>
+    </div>
+
+    <ul class="notif__list">
+      <li class="notif__item unread">
+        <img class="notif__avatar" src="./assets/images/avatar-mark-webber.webp" alt="Avatar">
+        <div class="notif__content">
+          <p class="notif__message">
+            <a href="#" class="notif__link">Mark Webber</a> reacted to your recent post
+            <a href="#" class="notif__link">My first tournament today!</a>
+          </p>
+          <p class="notif__time">1m ago</p>
+        </div>
+      </li>
+      <li class="notif__item unread"><img src="./assets/images/avatar-angela-gray.webp" alt="Avatar"
+          class="notif__avatar">
+        <div class="notif__content">
+          <p class="notif__message"><a href="#" class="notif__link">Angela Gray</a> followed you</p>
+          <p class="notif__time">5m ago</p>
+        </div>
+      </li>
+      <li class="notif__item unread"><img src="./assets/images/avatar-jacob-thompson.webp" alt="Avatar"
+          class="notif__avatar">
+        <div class="notif__content">
+          <p class="notif__message"><a href="#" class="notif__link">Jacob Thompson</a> has joined your group <a href="#"
+              class="notif__link">Chess Club</a></p>
+          <p class="notif__time">1 day ago</p>
+        </div>
+      </li>
+      <li class="notif__item unread"><img src="./assets/images/avatar-rizky-hasanuddin.webp" alt="Avatar"
+          class="notif__avatar">
+        <div class="notif__content">
+          <p class="notif__message"><a href="#" class="notif__link">Rizky Hasanuddin</a> sent you a private message
+          </p>
+          <p class="notif__time">5 days ago</p>
+          <p class="notif__chat">Hello, thanks for setting up the Chess Club. I've been a member for a few weeks now and
+            I'm already having lots of fun and improving my game.</p>
+        </div>
+      </li>
+      <li class="notif__item"><img src="./assets/images/avatar-kimberly-smith.webp" alt="Avatar" class="notif__avatar">
+        <div class="notif__content">
+          <p class="notif__message"><a href="#" class="notif__link">Kimberly Smith</a> commented on your picture</p>
+          <p class="notif__time">1 week ago</p>
+        </div>
+        <img src="./assets/images/image-chess.webp" alt="Chess" class="notif__image">
+      </li>
+      <li class="notif__item"><img src="./assets/images/avatar-nathan-peterson.webp" alt="Avatar" class="notif__avatar">
+        <div class="notif__content">
+          <p class="notif__message"><a href="#" class="notif__link">Nathan Peterson</a>reacted to your recent post
+            <span class="notif__link">5 end-game strategies to increase your win rate</span>
+          </p>
+          <p class="notif__time"></p>
+        </div>
+      </li>
+      <li class="notif__item"><img src="./assets/images/avatar-angela-gray.webp" alt="Avatar" class="notif__avatar">
+        <div class="notif__content">
+          <p class="notif__message"><a href="#" class="notif__link">Anna Kim </a the group Chess Club>left the group
+            <span class="notif__link">Chess Club</span>
+          </p>
+          <p class="notif__time">2 weeks ago</p>
+        </div>
+      </li>
+    </ul>
+  </div>
+
+  <footer class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>.
+    Coded by <a href="https://github.com/galihlaznur">galihlaznur</a>.
+  </footer>
+</body>
+
+</html>
